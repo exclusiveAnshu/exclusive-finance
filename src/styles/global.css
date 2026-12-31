@@ -1,0 +1,48 @@
+
+/* Apply predictable sizing to every element */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Base document styles */
+html {
+  font-size: 14px;
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: var(--font-primary);
+  background: var(--color-bg);
+  color: var(--color-text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Remove default link styling */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* Make form controls inherit application typography */
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+/* Make images responsive */
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* Root React container */
+#root {
+  min-height: 100vh;
+  width: 100%;
+}

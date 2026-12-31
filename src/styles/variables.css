@@ -1,0 +1,43 @@
+
+/* Design colors */
+:root {
+  --color-primary: #6c5dd3;
+  --color-primary-light: #eeeaff;
+
+  --color-bg: #f7f8fc;
+  --color-surface: #ffffff;
+  --color-sidebar: #ffffff;
+
+  --color-text: #20212c;
+  --color-text-muted: #858699;
+
+  --color-border: #ececf2;
+
+  --color-success: #22a06b;
+  --color-danger: #e05260;
+  --color-warning: #e5a000;
+
+/* Typography */
+  --font-primary: 'Inter', system-ui, sans-serif;
+
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+
+/* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+/* Shape and shadows */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+
+  --shadow-card: 0 2px 12px rgba(25, 25, 50, 0.04);
+}

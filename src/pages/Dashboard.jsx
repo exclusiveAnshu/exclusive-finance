@@ -1,5 +1,5 @@
 import IncomeExpenseChart from '../components/charts/IncomeExpenseChart';
-
+import CategoryExpenseChart from '../components/charts/CategoryExpenseChart';
 // Import icons for the summary cards
 
 import {
@@ -78,9 +78,10 @@ const Dashboard = () => {
 
             {/* Recent transactions */}
             <RecentTransactions transactions={data.recentTransactions}/>
-
-            <categoryData expenses={data.categoryData}/>
         </div>
+        
+        {/* Display expense breakdown by category */}
+        <CategoryExpenseChart data={data.categoryData}/>
     </section>
   )
 }
